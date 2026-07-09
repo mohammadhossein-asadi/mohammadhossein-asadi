@@ -66,47 +66,81 @@ Currently expanding my skills in full-stack development and exploring advanced f
 ## 🚀 Featured Projects
 
 ### Full-Stack Applications
+
 - **[Connectify NextJS](https://github.com/mohammadhossein-asadi/Connectify-NextJS)** — Modern social platform built with Next.js  
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://connectify-next-js.vercel.app)
+
 - **[Connectify Server](https://github.com/mohammadhossein-asadi/Connectify-server)** — RESTful backend for Connectify  
+
 - **[Connectify Client](https://github.com/mohammadhossein-asadi/Connectify-client)** — React frontend client  
 
 ### React & State Management
+
 - **[React Admin Dashboard](https://github.com/mohammadhossein-asadi/React-Admin-Dashboard)** — Comprehensive admin UI with Material-UI  
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://react-admin-dashboard-p.vercel.app/)
+
 - **[Redux Shopping Cart](https://github.com/mohammadhossein-asadi/Redux-Shopping-Cart-App)** — Redux state management patterns  
+
 - **[Redux Photos](https://github.com/mohammadhossein-asadi/redux-photos)** — Photo gallery with Redux  
+
 - **[Redux Toolkit Photos](https://github.com/mohammadhossein-asadi/reduxtoolkit-photos)** — Redux Toolkit patterns showcase  
+
 - **[BlogPost App (Redux Thunk)](https://github.com/mohammadhossein-asadi/BlogPost-App-redux-thunk)** — Async Redux with Thunk middleware  
+
 - **[React Redux Project](https://github.com/mohammadhossein-asadi/react-redux-project)** — Complete React + Redux example  
 
 ### Next.js & Portfolio
+
 - **[Next Personal Portfolio](https://github.com/mohammadhossein-asadi/Next-Personal-Portfolio)** — Portfolio site showcasing Next.js capabilities  
+  [![Custom Domain](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://portfolio.mohammadhs.com)
+
 - **[Personal Website](https://github.com/mohammadhossein-asadi/Personal-Website)** — Web presence & projects  
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://mohammadhossein1.vercel.app/)
+
 - **[Tic-Tac-Toe NextJS](https://github.com/mohammadhossein-asadi/Tic-Tac-Toe-NextJS)** — Game built with Next.js  
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://tic-tac-toe-next-js-p.vercel.app/)
 
 ### API & Backend Integration
+
 - **[YouTube API Project](https://github.com/mohammadhossein-asadi/Youtube-API)** ⭐ 4 stars — YouTube integration showcase  
+
 - **[Unsplash API](https://github.com/mohammadhossein-asadi/unsplash-api)** ⭐ 2 stars — Photo search using Unsplash API  
+
 - **[Telma Food](https://github.com/mohammadhossein-asadi/telmafood)** — Food delivery app  
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://telmafood.vercel.app/)
 
 ### Learning & Reference Projects
+
 - **[MERN Stack Tutorial](https://github.com/mohammadhossein-asadi/MERN-Stack-Tutorial-Ninja)** — End-to-end MERN stack guide  
+
 - **[Modern JavaScript Ninja](https://github.com/mohammadhossein-asadi/Modern-JavaScript-Ninja)** — JavaScript essentials & patterns  
+
 - **[Next.js](https://github.com/mohammadhossein-asadi/next-js)** — Next.js fundamentals & best practices  
+
 - **[Material-UI Tutorial](https://github.com/mohammadhossein-asadi/material-ui-tutorial)** — MUI components deep dive  
+
 - **[Express Tutorial](https://github.com/mohammadhossein-asadi/express-tutorial)** — Express.js backend basics  
+
 - **[Firebase 9 Getting Started](https://github.com/mohammadhossein-asadi/Getting-Started-with-Firebase-9)** — Firebase initialization & setup  
 
 ### Testing & Quality
+
 - **[Jest Supertest Crash Course](https://github.com/mohammadhossein-asadi/Jest-Supertest-Crash-Course)** — Test-driven development  
+
 - **[Jest Practice](https://github.com/mohammadhossein-asadi/Jest-practice)** — Jest testing patterns  
 
 ### Authentication & Security
+
 - **[Auth Tutorial](https://github.com/mohammadhossein-asadi/Auth_tutorial)** — Authentication flows & security  
+
 - **[Firebase Auth CRUD Project](https://github.com/mohammadhossein-asadi/firebase-auth-crud-project)** — Firebase authentication & data management  
 
 ### Architecture & Reference
+
 - **[Architect-AI](https://github.com/mohammadhossein-asadi/Architect-AI)** — System design & architecture patterns  
+
 - **[The Book of Secret Knowledge](https://github.com/mohammadhossein-asadi/the-book-of-secret-knowledge)** — Developer knowledge base  
+
 - **[Tech Interview Handbook](https://github.com/mohammadhossein-asadi/tech-interview-handbook)** — Interview preparation guide  
 
 ---
