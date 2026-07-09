@@ -68,7 +68,7 @@ Currently expanding my skills in full-stack development and exploring advanced f
 ### Full-Stack Applications
 
 - **[Connectify NextJS](https://github.com/mohammadhossein-asadi/Connectify-NextJS)** — Modern social platform built with Next.js  
-  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://connectify-next-js.vercel.app)
+  [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://connectify-next-js.vercel.app/)
 
 - **[Connectify Server](https://github.com/mohammadhossein-asadi/Connectify-server)** — RESTful backend for Connectify  
 
@@ -92,7 +92,7 @@ Currently expanding my skills in full-stack development and exploring advanced f
 ### Next.js & Portfolio
 
 - **[Next Personal Portfolio](https://github.com/mohammadhossein-asadi/Next-Personal-Portfolio)** — Portfolio site showcasing Next.js capabilities  
-  [![Custom Domain](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://portfolio.mohammadhs.com)
+  [![Custom Domain](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://personal-website-next-js-steel.vercel.app/)
 
 - **[Personal Website](https://github.com/mohammadhossein-asadi/Personal-Website)** — Web presence & projects  
   [![Vercel](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://mohammadhossein1.vercel.app/)
