@@ -1,155 +1,177 @@
+<div align="center">
 
-<h1 align="center">⚡ Hi , I'm Mohammadhossein Asadi ⚡</h1>
+# ⚡ Mohammadhossein Asadi
 
-<h3 align="center">A passionate frontend developer</h3>
+**Frontend Engineer | React & Next.js Specialist | JavaScript Enthusiast**
 
-<h3 align="left" style="display: inline-flex; align-items: center;">
-  <img
-    src="https://icon-icons.com/downloadimage.php?id=54132&root=564/PNG/512/&file=Steve_Jobs_icon-icons.com_54132.png"
-    width="40px"
-    height="40px"
-    alt="Steve_Jobs_icon-icons"
-    style="margin-right: 5px;"
-  />
-  Steve Jobs:
-</h3>
-<h4 align="center">
-    "Everyone should learn computer programming because programming teaches you
-    how to think."
-</h4>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammadhossein-asadi/)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Mohammad_h_sd)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mohammadhossein_sd/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mha7779@gmail.com)
 
-<p align="center">
-    <img width="400px" height="300px"
-        src="https://user-images.githubusercontent.com/120955025/236538649-3ec87fd6-5799-4d4d-b1d1-5ba817b11de1.gif" />
-</p>
+> *"Everyone should learn computer programming because programming teaches you how to think."* — Steve Jobs
 
-- 🌱 I’m currently learning **FrontEndTopics** 
-- 👨‍💻 All of my projects are available at [GITHUB](https://github.com/mohammadhossein-asadi) 
-- 💬 Ask me about **Javascript, React, Redux, API, PWA, MUI, Bootstrap, TailwindCss, HTML5, CSS3** 
-- 📫 How to reach me **mha7779@gmail.com**
-
-<h3 align="left">Languages and Tools:</h3>
-
-<div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap;">
-  <table align="center">
-  <tr>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
-      <br />TypeScript
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
-      <br />JavaScript
-    </td>
-     <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="65" height="65" />
-      <br />ReactJS
-    </td>
-    <td align="center" width="85">
-      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/NextJS-Dark.svg"
-        alt="icon" width="65" height="65" />
-      <br />NextJS
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="65" height="65" />
-      <br />Redux
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=nodejs" alt="icon" width="65" height="65" />
-      <br />NodeJs
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=expressjs" alt="icon" width="65" height="65" />
-      <br />ExpressJS
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=mongodb" alt="icon" width="65" height="65" />
-      <br />MongoDB
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML5" />
-      <br />HTML
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=css" width="65" height="65" alt="css" />
-      <br />CSS
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="65" height="65" />
-      <br />GraphQL
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/sass-icon.svg" width="65" height="65" alt="Sass" />
-      <br />Sass
-    </td>
-    <td align="center" width="85">
-      <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/MaterialUI-Dark.svg"
-        width="65" height="65" alt="MaterialUI" />
-      <br />MaterialUI
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="65" height="65" alt="bootstrap" />
-      <br />Bootstrap
-    </td>
-    <td align="center" width="85">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="65" height="65" alt="tailwind" />
-      <br />TailwindCss
-    </td>
-    <td align="center" width="85">
-      <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png"
-        width="65" height="65" alt="Git" />
-      <br />Git
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="65" height="65" />
-      <br />Github
-    </td>
-    <td align="center" width="85">
-      <img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" height="65" />
-      <br />Webpack
-    </td>
-    
-  </tr>
-</table>
 </div>
 
-<p align="center">
-    <a href="https://wakatime.com/@Goblin8888">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammadhossein-asadi&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Total%20contribution%20graph%20in%20all%20repo"
-            width="95%" alt="activity graph" />
-    </a>
-</p>
+---
 
-<p align="center">
-    <a href="https://github.com/mohammadhossein-asadi?tab=repositories"><img
-            src="https://github-readme-stats-one-bice.vercel.app/api?username=mohammadhossein-asadi&theme=gotham&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR"
-            width="48%" alt="@Goblin's github-readme-stats" /></a>
-    <a href="https://github.com/PrinceGoblinTech?tab=stars"><img
-            src="https://github-readme-streak-stats.herokuapp.com?user=PrinceGoblinTech&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D"
-            width="48%" alt="@Goblin's github-readme-streak-stats" /></a>
-</p>
+## 🎯 About Me
 
-<p align="center">
-    <a href="https://gist.github.com/mohammadhossein-asadi"><img
-            src="https://profile-counter.glitch.me/{mohammadhossein-asadi/count.svg"
-            alt="PrinceGoblinTech :: Visitor's Count" /></a>
-    <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="e"
-    style="max-width: 100%" />
-</p>
+Passionate frontend engineer with deep expertise in **React**, **Next.js**, **Redux**, and modern JavaScript tooling. I specialize in building performant, scalable user interfaces with clean architecture and exceptional developer experience.
 
+Currently expanding my skills in full-stack development and exploring advanced frontend patterns.
 
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-    <a href="https://twitter.com/Mohammad_h_sd" target="_blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
-            alt="Mohammad_h_sd" height="30" width="40" /></a>
-    <a href="https://www.linkedin.com/in/mohammadhossein-asadi/" target="_blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-            alt="mohammadhossein-asadi" height="30" width="40" /></a>
-    <a href="https://www.instagram.com/mohammadhossein_sd/" target="_blank"><img align="center"
-            src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-            alt="mohammadhossein_sd" height="30" width="40" /></a>
-</p>
+## 🛠️ Tech Stack
+
+### **Core Languages & Frameworks**
+
+| TypeScript | JavaScript | React | Next.js | Node.js |
+|:---:|:---:|:---:|:---:|:---:|
+| ![TypeScript](https://techstack-generator.vercel.app/ts-icon.svg) | ![JavaScript](https://techstack-generator.vercel.app/js-icon.svg) | ![React](https://techstack-generator.vercel.app/react-icon.svg) | ![Next.js](https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/NextJS-Dark.svg) | ![Node.js](https://skillicons.dev/icons?i=nodejs) |
+
+### **State Management & APIs**
+
+| Redux | Express.js | GraphQL | MongoDB |
+|:---:|:---:|:---:|:---:|
+| ![Redux](https://techstack-generator.vercel.app/redux-icon.svg) | ![Express](https://skillicons.dev/icons?i=expressjs) | ![GraphQL](https://techstack-generator.vercel.app/graphql-icon.svg) | ![MongoDB](https://skillicons.dev/icons?i=mongodb) |
+
+### **Styling & Design Systems**
+
+| HTML5 | CSS3 | Sass | Tailwind CSS | Material-UI | Bootstrap |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![HTML5](https://skillicons.dev/icons?i=html) | ![CSS3](https://skillicons.dev/icons?i=css) | ![Sass](https://techstack-generator.vercel.app/sass-icon.svg) | ![Tailwind](https://skillicons.dev/icons?i=tailwind) | ![MUI](https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/MaterialUI-Dark.svg) | ![Bootstrap](https://skillicons.dev/icons?i=bootstrap) |
+
+### **Development Tools**
+
+| Git | GitHub | Webpack | Jest | Firebase |
+|:---:|:---:|:---:|:---:|:---:|
+| ![Git](https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png) | ![GitHub](https://techstack-generator.vercel.app/github-icon.svg) | ![Webpack](https://techstack-generator.vercel.app/webpack-icon.svg) | ![Jest](https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/Jest.svg) | ![Firebase](https://raw.githubusercontent.com/tandpfun/skill-icons/59059d9d1a2c092696dc66e00931cc1181a4ce1f/icons/Firebase-Dark.svg) |
+
+---
+
+## 📊 My Development Activity
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohammadhossein-asadi&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Contribution%20Activity%20Over%20Time)
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats-one-bice.vercel.app/api?username=mohammadhossein-asadi&theme=gotham&show_icons=true&count_private=true&hide_border=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)](https://github.com/mohammadhossein-asadi?tab=repositories)
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mohammadhossein-asadi&theme=gotham&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)](https://github.com/mohammadhossein-asadi)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### **Full-Stack Applications**
+
+- **[Connectify NextJS](https://github.com/mohammadhossein-asadi/Connectify-NextJS)** — Modern social platform built with Next.js  
+- **[Connectify Server](https://github.com/mohammadhossein-asadi/Connectify-server)** — RESTful backend for Connectify  
+- **[Connectify Client](https://github.com/mohammadhossein-asadi/Connectify-client)** — React frontend client  
+
+### **React & State Management**
+
+- **[React Admin Dashboard](https://github.com/mohammadhossein-asadi/React-Admin-Dashboard)** — Comprehensive admin UI with Material-UI  
+- **[Redux Shopping Cart](https://github.com/mohammadhossein-asadi/Redux-Shopping-Cart-App)** — Redux state management patterns  
+- **[Redux Photos](https://github.com/mohammadhossein-asadi/redux-photos)** — Photo gallery with Redux  
+- **[Redux Toolkit Photos](https://github.com/mohammadhossein-asadi/reduxtoolkit-photos)** — Redux Toolkit patterns showcase  
+- **[BlogPost App (Redux Thunk)](https://github.com/mohammadhossein-asadi/BlogPost-App-redux-thunk)** — Async Redux with Thunk middleware  
+- **[React Redux Project](https://github.com/mohammadhossein-asadi/react-redux-project)** — Complete React + Redux example  
+
+### **Next.js & Portfolio**
+
+- **[Next Personal Portfolio](https://github.com/mohammadhossein-asadi/Next-Personal-Portfolio)** — Portfolio site showcasing Next.js capabilities  
+- **[Personal Website](https://github.com/mohammadhossein-asadi/Personal-Website)** — Web presence & projects  
+- **[Tic-Tac-Toe NextJS](https://github.com/mohammadhossein-asadi/Tic-Tac-Toe-NextJS)** — Game built with Next.js  
+
+### **API & Backend Integration**
+
+- **[YouTube API Project](https://github.com/mohammadhossein-asadi/Youtube-API)** — YouTube integration showcase ⭐ 4 stars  
+- **[Unsplash API](https://github.com/mohammadhossein-asadi/unsplash-api)** — Photo search using Unsplash API ⭐ 2 stars  
+- **[Telma Food](https://github.com/mohammadhossein-asadi/telmafood)** — Food delivery app  
+
+### **Learning & Reference Projects**
+
+- **[MERN Stack Tutorial](https://github.com/mohammadhossein-asadi/MERN-Stack-Tutorial-Ninja)** — End-to-end MERN stack guide  
+- **[Modern JavaScript Ninja](https://github.com/mohammadhossein-asadi/Modern-JavaScript-Ninja)** — JavaScript essentials & patterns  
+- **[Next.js](https://github.com/mohammadhossein-asadi/next-js)** — Next.js fundamentals & best practices  
+- **[Material-UI Tutorial](https://github.com/mohammadhossein-asadi/material-ui-tutorial)** — MUI components deep dive  
+- **[Express Tutorial](https://github.com/mohammadhossein-asadi/express-tutorial)** — Express.js backend basics  
+- **[Firebase 9 Getting Started](https://github.com/mohammadhossein-asadi/Getting-Started-with-Firebase-9)** — Firebase initialization & setup  
+
+### **Testing & Quality**
+
+- **[Jest Supertest Crash Course](https://github.com/mohammadhossein-asadi/Jest-Supertest-Crash-Course)** — Test-driven development  
+- **[Jest Practice](https://github.com/mohammadhossein-asadi/Jest-practice)** — Jest testing patterns  
+
+### **Authentication & Security**
+
+- **[Auth Tutorial](https://github.com/mohammadhossein-asadi/Auth_tutorial)** — Authentication flows & security  
+- **[Firebase Auth CRUD Project](https://github.com/mohammadhossein-asadi/firebase-auth-crud-project)** — Firebase authentication & data management  
+
+### **Architecture & Reference**
+
+- **[Architect-AI](https://github.com/mohammadhossein-asadi/Architect-AI)** — System design & architecture patterns  
+- **[The Book of Secret Knowledge](https://github.com/mohammadhossein-asadi/the-book-of-secret-knowledge)** — Developer knowledge base  
+- **[Tech Interview Handbook](https://github.com/mohammadhossein-asadi/tech-interview-handbook)** — Interview preparation guide  
+
+---
+
+## 💡 What I'm Currently Learning
+
+- Advanced Next.js patterns (ISR, streaming, middleware)
+- Server components and edge computing
+- Performance optimization (Core Web Vitals, bundle analysis)
+- Design systems and component architecture
+- Full-stack TypeScript development
+
+---
+
+## 🎓 Expertise Areas
+
+### **Frontend Excellence**
+- ✅ Component architecture & reusable patterns
+- ✅ State management (Redux, Context API)
+- ✅ Performance optimization & code splitting
+- ✅ Responsive design & accessibility
+- ✅ Testing strategies (unit, integration, E2E)
+
+### **Full-Stack Capability**
+- ✅ Node.js & Express backend development
+- ✅ Database design (MongoDB, relational databases)
+- ✅ RESTful & GraphQL API design
+- ✅ Authentication & security best practices
+- ✅ Deployment & CI/CD pipelines
+
+---
+
+## 📞 Get In Touch
+
+I'm always interested in collaborating on **challenging frontend projects**, discussing **architecture patterns**, or helping with **technical mentoring**.
+
+- **Email:** [mha7779@gmail.com](mailto:mha7779@gmail.com)
+- **LinkedIn:** [@mohammadhossein-asadi](https://www.linkedin.com/in/mohammadhossein-asadi/)
+- **Twitter:** [@Mohammad_h_sd](https://twitter.com/Mohammad_h_sd)
+- **GitHub:** [@mohammadhossein-asadi](https://github.com/mohammadhossein-asadi)
+
+---
+
+## 📈 GitHub Overview
+
+![Profile Views](https://profile-counter.glitch.me/mohammadhossein-asadi/count.svg)
+
+![GitHub Contribution Snake](https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg)
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Mohammadhossein Asadi**
+
+*Always learning. Always building. Always improving.*
+
+</div>
