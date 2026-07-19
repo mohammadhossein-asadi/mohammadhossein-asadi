@@ -30,6 +30,65 @@
 
 </div>
 
+<br/>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![GitHub Metrics](https://github-readme-metrics-api.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=ffffff&border_color=00D9FF&include_all_commits=true&count_private=true)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<a href="https://github.com/mohammadhossein-asadi">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadhossein-asadi&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=ffffff&border_color=00D9FF&langs_count=8&layout=compact"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mohammadhossein-asadi&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=ffffff&border_color=00D9FF&show_icons=true&include_all_commits=true&count_private=true"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammadhossein-asadi&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=7C3AED&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=mohammadhossein-asadi&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10&row=2)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=mohammadhossein-asadi&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Contribution%20Activity%20Over%20Time&bg_color=0D1117&color=00D9FF&line=7C3AED&point=ffffff)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=mohammadhossein-asadi&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS&border_color=7C3AED)
+
+</div>
+
 ---
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="30"/> About Me
@@ -62,9 +121,9 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase&perline=8&theme=dark"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase&perline=8&theme=light"/>
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase&perline=8&theme=dark"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase,postgresql,redis,docker,linux,vscode,figma,photoshop&perline=10&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase,postgresql,redis,docker,linux,vscode,figma,photoshop&perline=10&theme=light"/>
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,redux,express,graphql,mongodb,html,css,sass,tailwind,materialui,bootstrap,git,github,webpack,jest,firebase,postgresql,redis,docker,linux,vscode,figma,photoshop&perline=10&theme=dark"/>
 </picture>
 
 </div>
@@ -73,76 +132,78 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 
 ### Core Expertise
 
+<div align="center">
+
 <table>
 <tr>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>TypeScript</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>JavaScript</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>React</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>Next.js</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>Node.js</b></sub>
 
 </td>
 </tr>
 <tr>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>Redux</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>Express</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="60" height="60"/>
 <br/>
 <sub><b>GraphQL</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="60" height="60"/>
 <br/>
 <sub><b>MongoDB</b></sub>
 
 </td>
-<td align="center" width="120">
+<td align="center" width="140">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="60" height="60"/>
 <br/>
 <sub><b>Firebase</b></sub>
 
@@ -150,48 +211,52 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 </tr>
 </table>
 
+</div>
+
 ### Styling & Design
+
+<div align="center">
 
 <table>
 <tr>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>HTML5</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>CSS3</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Sass</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="50" height="50"/>
 <br/>
 <sub><b>Tailwind</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Material UI</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Bootstrap</b></sub>
 
@@ -199,48 +264,52 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 </tr>
 </table>
 
+</div>
+
 ### DevOps & Tools
+
+<div align="center">
 
 <table>
 <tr>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Git</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>GitHub</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Webpack</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="50" height="50"/>
 <br/>
 <sub><b>Jest</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Vercel</b></sub>
 
 </td>
-<td align="center" width="100">
+<td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="50" height="50"/>
 <br/>
 <sub><b>npm</b></sub>
 
@@ -248,91 +317,65 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 </tr>
 </table>
 
-<details>
-<summary><strong>More Skills (Click to expand)</strong></summary>
-<br/>
+</div>
+
+### More Technologies
+
+<div align="center">
 
 <table>
 <tr>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>PostgreSQL</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>Redis</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>Docker</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>Linux</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>VS Code</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="45" height="45"/>
 <br/>
 <sub><b>Figma</b></sub>
 
 </td>
-<td align="center" width="80">
+<td align="center" width="100">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="35" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="45" height="45"/>
 <br/>
 <sub><b>Photoshop</b></sub>
 
 </td>
 </tr>
 </table>
-
-</details>
-
----
-
-## <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" width="400"/>
-
-<div align="center">
-
-### GitHub Stats & Achievements
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&card_width=495"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true&bg_color=ffffff&card_width=495"/>
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=mohammadhossein-asadi&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=7C3AED&fire=00D9FF&currStreakLabel=00D9FF&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=ffffff"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=mohammadhossein-asadi&theme=default&hide_border=true"/>
-  <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mohammadhossein-asadi&theme=radical&hide_border=true"/>
-</picture>
-
-</div>
-
-<div align="center">
-
-![GitHub Profile Trophy](https://github-profile-trophy.vercel.app/?username=mohammadhossein-asadi&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10)
 
 </div>
 
@@ -523,16 +566,6 @@ graph LR
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="30"/> GitHub Activity
-
-<div align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mohammadhossein-asadi&theme=react-dark&hide_border=true&hide_title=false&area=true&custom_title=Contribution%20Activity%20Over%20Time)
-
-</div>
-
----
-
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="30"/> Learning & Reference
 
 <details>
@@ -659,7 +692,7 @@ graph LR
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=mohammadhossein-asadi&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=mohammadhossein-asadi&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS&border_color=7C3AED)
 
 <br/>
 
