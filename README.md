@@ -69,20 +69,242 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 
 </div>
 
-<details>
-<summary><strong>Core Expertise (Click to expand)</strong></summary>
 <br/>
 
-| Category | Technologies |
-|:---------|:-------------|
-| **Languages** | `TypeScript` `JavaScript` `ES6+` |
-| **Frameworks** | `React` `Next.js` `Node.js` `Express` |
-| **State Management** | `Redux` `Redux Toolkit` `Context API` |
-| **Styling** | `Tailwind CSS` `Sass` `Material-UI` `CSS Modules` |
-| **Databases** | `MongoDB` `Firebase Firestore` |
-| **APIs** | `RESTful` `GraphQL` `REST` |
-| **Testing** | `Jest` `Supertest` `React Testing Library` |
-| **DevOps** | `Git` `GitHub Actions` `Vercel` `Webpack` |
+### Core Expertise
+
+<table>
+<tr>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>TypeScript</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>JavaScript</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>React</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>Next.js</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>Node.js</b></sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>Redux</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>Express</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="50" height="50"/>
+<br/>
+<sub><b>GraphQL</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50" height="50"/>
+<br/>
+<sub><b>MongoDB</b></sub>
+
+</td>
+<td align="center" width="120">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="50" height="50"/>
+<br/>
+<sub><b>Firebase</b></sub>
+
+</td>
+</tr>
+</table>
+
+### Styling & Design
+
+<table>
+<tr>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>HTML5</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>CSS3</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Sass</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="40" height="40"/>
+<br/>
+<sub><b>Tailwind</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Material UI</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Bootstrap</b></sub>
+
+</td>
+</tr>
+</table>
+
+### DevOps & Tools
+
+<table>
+<tr>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Git</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>GitHub</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Webpack</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/>
+<br/>
+<sub><b>Jest</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="40" height="40"/>
+<br/>
+<sub><b>Vercel</b></sub>
+
+</td>
+<td align="center" width="100">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40"/>
+<br/>
+<sub><b>npm</b></sub>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>More Skills (Click to expand)</strong></summary>
+<br/>
+
+<table>
+<tr>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>PostgreSQL</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>Redis</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>Docker</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>Linux</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>VS Code</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="35" height="35"/>
+<br/>
+<sub><b>Figma</b></sub>
+
+</td>
+<td align="center" width="80">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="35" height="35"/>
+<br/>
+<sub><b>Photoshop</b></sub>
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -135,12 +357,32 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 <summary><strong>React & State Management Projects</strong></summary>
 <br/>
 
-| Project | Description | Status |
-|:--------|:------------|:------:|
-| [Redux Shopping Cart](https://github.com/mohammadhossein-asadi/Redux-Shopping-Cart-App) | Redux state management patterns | ![](https://img.shields.io/badge/-Complete-brightgreen) |
-| [Redux Toolkit Photos](https://github.com/mohammadhossein-asadi/reduxtoolkit-photos) | Redux Toolkit patterns showcase | ![](https://img.shields.io/badge/-Complete-brightgreen) |
-| [BlogPost App](https://github.com/mohammadhossein-asadi/BlogPost-App-redux-thunk) | Async Redux with Thunk middleware | ![](https://img.shields.io/badge/-Complete-brightgreen) |
-| [React Redux Project](https://github.com/mohammadhossein-asadi/react-redux-project) | Complete React + Redux example | ![](https://img.shields.io/badge/-Complete-brightgreen) |
+<table>
+<tr>
+<td align="center">
+
+[![Redux Shopping Cart](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Redux-Shopping-Cart-App&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Redux-Shopping-Cart-App)
+
+</td>
+<td align="center">
+
+[![Redux Toolkit Photos](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=reduxtoolkit-photos&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/reduxtoolkit-photos)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![BlogPost App](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=BlogPost-App-redux-thunk&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/BlogPost-App-redux-thunk)
+
+</td>
+<td align="center">
+
+[![React Redux Project](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=react-redux-project&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/react-redux-project)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -148,11 +390,35 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 <summary><strong>Next.js & Portfolio Projects</strong></summary>
 <br/>
 
-| Project | Description | Live Demo |
-|:--------|:------------|:---------:|
-| [Next Personal Portfolio](https://github.com/mohammadhossein-asadi/Next-Personal-Portfolio) | Portfolio site showcasing Next.js | ![](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white) |
-| [Personal Website](https://github.com/mohammadhossein-asadi/Personal-Website) | Web presence & projects | ![](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white) |
-| [Tic-Tac-Toe NextJS](https://github.com/mohammadhossein-asadi/Tic-Tac-Toe-NextJS) | Interactive game built with Next.js | ![](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white) |
+<table>
+<tr>
+<td align="center">
+
+[![Next Personal Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Next-Personal-Portfolio&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Next-Personal-Portfolio)
+[![Live](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://personal-website-next-js-steel.vercel.app/)
+
+</td>
+<td align="center">
+
+[![Personal Website](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Personal-Website&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Personal-Website)
+[![Live](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://mohammadhossein1.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![Tic-Tac-Toe NextJS](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Tic-Tac-Toe-NextJS&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Tic-Tac-Toe-NextJS)
+[![Live](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://tic-tac-toe-next-js-p.vercel.app/)
+
+</td>
+<td align="center">
+
+[![Connectify Client](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Connectify-client&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Connectify-client)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -160,11 +426,35 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 <summary><strong>API & Backend Integration</strong></summary>
 <br/>
 
-| Project | Stars | Description |
-|:--------|:-----:|:------------|
-| [YouTube API Project](https://github.com/mohammadhossein-asadi/Youtube-API) | ![](https://img.shields.io/github/stars/mohammadhossein-asadi/Youtube-API?style=social) | YouTube integration showcase |
-| [Unsplash API](https://github.com/mohammadhossein-asadi/unsplash-api) | ![](https://img.shields.io/github/stars/mohammadhossein-asadi/unsplash-api?style=social) | Photo search using Unsplash API |
-| [Telma Food](https://github.com/mohammadhossein-asadi/telmafood) | ![](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white) | Food delivery app |
+<table>
+<tr>
+<td align="center">
+
+[![YouTube API Project](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Youtube-API&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Youtube-API)
+![](https://img.shields.io/github/stars/mohammadhossein-asadi/Youtube-API?style=social)
+
+</td>
+<td align="center">
+
+[![Unsplash API](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=unsplash-api&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/unsplash-api)
+![](https://img.shields.io/github/stars/mohammadhossein-asadi/unsplash-api?style=social)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![Telma Food](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=telmafood&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/telmafood)
+[![Live](https://img.shields.io/badge/LIVE-00D9FF?style=flat-square&logo=vercel&logoColor=white)](https://telmafood.vercel.app/)
+
+</td>
+<td align="center">
+
+[![Connectify Server](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Connectify-server&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Connectify-server)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -249,14 +539,44 @@ graph LR
 <summary><strong>Knowledge Base Projects</strong></summary>
 <br/>
 
-| Project | Focus Area |
-|:--------|:-----------|
-| [MERN Stack Tutorial](https://github.com/mohammadhossein-asadi/MERN-Stack-Tutorial-Ninja) | End-to-end MERN stack guide |
-| [Modern JavaScript Ninja](https://github.com/mohammadhossein-asadi/Modern-JavaScript-Ninja) | JavaScript essentials & patterns |
-| [Next.js Fundamentals](https://github.com/mohammadhossein-asadi/next-js) | Next.js fundamentals & best practices |
-| [Material-UI Tutorial](https://github.com/mohammadhossein-asadi/material-ui-tutorial) | MUI components deep dive |
-| [Express Tutorial](https://github.com/mohammadhossein-asadi/express-tutorial) | Express.js backend basics |
-| [Firebase 9 Getting Started](https://github.com/mohammadhossein-asadi/Getting-Started-with-Firebase-9) | Firebase initialization & setup |
+<table>
+<tr>
+<td align="center">
+
+[![MERN Stack Tutorial](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=MERN-Stack-Tutorial-Ninja&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/MERN-Stack-Tutorial-Ninja)
+
+</td>
+<td align="center">
+
+[![Modern JavaScript Ninja](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Modern-JavaScript-Ninja&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Modern-JavaScript-Ninja)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![Next.js Fundamentals](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=next-js&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/next-js)
+
+</td>
+<td align="center">
+
+[![Material-UI Tutorial](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=material-ui-tutorial&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/material-ui-tutorial)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![Express Tutorial](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=express-tutorial&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/express-tutorial)
+
+</td>
+<td align="center">
+
+[![Firebase 9 Getting Started](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Getting-Started-with-Firebase-9&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Getting-Started-with-Firebase-9)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -264,12 +584,32 @@ graph LR
 <summary><strong>Testing & Quality</strong></summary>
 <br/>
 
-| Project | Focus Area |
-|:--------|:-----------|
-| [Jest Supertest Crash Course](https://github.com/mohammadhossein-asadi/Jest-Supertest-Crash-Course) | Test-driven development |
-| [Jest Practice](https://github.com/mohammadhossein-asadi/Jest-practice) | Jest testing patterns |
-| [Auth Tutorial](https://github.com/mohammadhossein-asadi/Auth_tutorial) | Authentication flows & security |
-| [Firebase Auth CRUD](https://github.com/mohammadhossein-asadi/firebase-auth-crud-project) | Firebase authentication & data management |
+<table>
+<tr>
+<td align="center">
+
+[![Jest Supertest Crash Course](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Jest-Supertest-Crash-Course&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Jest-Supertest-Crash-Course)
+
+</td>
+<td align="center">
+
+[![Jest Practice](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Jest-practice&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Jest-practice)
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+[![Auth Tutorial](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Auth_tutorial&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Auth_tutorial)
+
+</td>
+<td align="center">
+
+[![Firebase Auth CRUD](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=firebase-auth-crud-project&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/firebase-auth-crud-project)
+
+</td>
+</tr>
+</table>
 
 </details>
 
@@ -277,11 +617,27 @@ graph LR
 <summary><strong>Architecture & Reference</strong></summary>
 <br/>
 
-| Project | Focus Area |
-|:--------|:-----------|
-| [Architect-AI](https://github.com/mohammadhossein-asadi/Architect-AI) | System design & architecture patterns |
-| [The Book of Secret Knowledge](https://github.com/mohammadhossein-asadi/the-book-of-secret-knowledge) | Developer knowledge base |
-| [Tech Interview Handbook](https://github.com/mohammadhossein-asadi/tech-interview-handbook) | Interview preparation guide |
+<table>
+<tr>
+<td align="center">
+
+[![Architect-AI](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=Architect-AI&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/Architect-AI)
+
+</td>
+<td align="center">
+
+[![The Book of Secret Knowledge](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=the-book-of-secret-knowledge&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/the-book-of-secret-knowledge)
+
+</td>
+</tr>
+<tr>
+<td align="center" colspan="2">
+
+[![Tech Interview Handbook](https://github-readme-stats.vercel.app/api/pin/?username=mohammadhossein-asadi&repo=tech-interview-handbook&theme=radical&hide_border=true)](https://github.com/mohammadhossein-asadi/tech-interview-handbook)
+
+</td>
+</tr>
+</table>
 
 </details>
 
