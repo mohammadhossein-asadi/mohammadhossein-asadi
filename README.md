@@ -42,7 +42,7 @@
 
 <div align="center">
 
-![GitHub Metrics](https://github-readme-metrics-api.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=ffffff&border_color=00D9FF&include_all_commits=true&count_private=true)
+![GitHub Metrics](https://github-readme-stats.vercel.app/api?username=mohammadhossein-asadi&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7C3AED&text_color=ffffff&border_color=00D9FF&include_all_commits=true&count_private=true)
 
 </div>
 
@@ -242,7 +242,7 @@ Passionate frontend engineer who transforms complex ideas into **elegant, perfor
 </td>
 <td align="center" width="120">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="50" height="50"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="50" height="50"/>
 <br/>
 <sub><b>Tailwind</b></sub>
 
