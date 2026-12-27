@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="88" height="88" role="img" aria-label="MH logo">
+  <defs>
+    <linearGradient id="plateGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e6e6ea"/>
+    </linearGradient>
+    <linearGradient id="mGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8F0D8">
+        <animate attributeName="stop-color" values="#C8F0D8;#FFE08A;#FF9B8A;#C8B0FF;#7AD7F0;#C8F0D8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="55%" stop-color="#7ED9A8">
+        <animate attributeName="stop-color" values="#7ED9A8;#E8C84A;#EF6B6B;#9B7DFF;#4DB8D9;#7ED9A8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2F6B72">
+        <animate attributeName="stop-color" values="#2F6B72;#B8860B;#B91C1C;#5B21B6;#0E7490;#2F6B72" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="hGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8E8D0">
+        <animate attributeName="stop-color" values="#B8E8D0;#FFE59A;#FFB4A8;#D4C4FF;#9AE4F5;#B8E8D0" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#3A7A82">
+        <animate attributeName="stop-color" values="#3A7A82;#CA8A04;#DC2626;#6D28D9;#0891B2;#3A7A82" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="plateShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <g filter="url(#plateShadow)">
+    <rect x="6" y="6" width="76" height="76" rx="18" ry="18" fill="url(#plateGrad)" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+    <rect x="6" y="6" width="76" height="76" rx="18" ry="18" fill="url(#gloss)" opacity="0.55"/>
+    <rect x="6" y="6" width="76" height="76" rx="18" ry="18" fill="#000" opacity="0">
+      <animate attributeName="opacity" values="0;0.04;0;0.03;0;0" keyTimes="0;0.07;0.16;0.26;0.38;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g filter="url(#softGlow)">
+    <g transform="translate(44 44)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;1.14;1.03;1.10;1;1" keyTimes="0;0.07;0.16;0.26;0.38;1" dur="1.5s" repeatCount="indefinite"/>
+        <g transform="translate(-44 -44)">
+          <path fill="url(#mGrad)" d="M16 62 L16 28 L28 48 L40 28 L40 62 L34.5 62 L34.5 42 L28 52 L21.5 42 L21.5 62 Z"/>
+          <path fill="url(#hGrad)" d="M48 62 L48 28 L54.5 28 L54.5 41 L65.5 41 L65.5 28 L72 28 L72 62 L65.5 62 L65.5 47 L54.5 47 L54.5 62 Z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="6" y="6" width="76" height="76" rx="18" ry="18" fill="none" stroke-width="1.5" opacity="0.55">
+    <animate attributeName="stroke" values="#ef4444;#eab308;#22c55e;#3b82f6;#a855f7;#ef4444" dur="6s" repeatCount="indefinite"/>
+  </rect>
+</svg>
